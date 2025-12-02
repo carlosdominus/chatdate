@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ChatDate</title>
+    <meta name="description" content="Nunca mais seja ignorado por mandar uma mensagem clichê." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Poppins', 'sans-serif'],
+            },
+            colors: {
+              background: '#fdfdfe',
+              dark: '#111113',
+              primary: '#1786ff',
+              secondary: '#eff0f3',
+            },
+            backgroundImage: {
+              'text-gradient-dark': 'radial-gradient(100% 175% at 50% 50%, rgb(238, 238, 240) 0%, rgb(148, 180, 255) 100%)',
+              'text-gradient-light': 'radial-gradient(100% 175% at 50% 50%, rgb(64, 64, 64) 0%, rgb(41, 47, 61) 100%)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #fdfdfe;
+      }
+      .text-gradient-dark {
+        background-image: radial-gradient(100% 175% at 50% 50%, rgb(238, 238, 240) 0%, rgb(148, 180, 255) 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .text-gradient-light {
+        background-image: radial-gradient(100% 175% at 50% 50%, rgb(64, 64, 64) 0%, rgb(41, 47, 61) 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
